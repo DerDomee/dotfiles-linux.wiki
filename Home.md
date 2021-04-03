@@ -3,7 +3,7 @@
 All of my dotfiles are found in this repository. They are set up in a way that the repository can be managed via a custom alias command `config`. See [Installation](#installation) on how to setup this behaviour.
 
 ## Table of contents
-1. [Supported apps and programs](#supported-apps-and-programs)
+1. [Supported apps and programs](#supported apps and programs)
 2. [XDG-Directories vs legacy dotfiles](#xdg-directories-vs-legcy-dotfiles)
 3. [Installation](#installation)
     1. [Dependencies](#dependencies)
