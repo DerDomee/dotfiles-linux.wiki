@@ -17,12 +17,12 @@ All of my dotfiles are found in this repository. They are set up in a way that t
 
 ## Supported apps and programms
 
-| Application   | Dotfile type | Dependencies | Works out of box   | Required extra steps                    |
-| ------------- | ------------ | ------------ | :----------------: | --------------------------------------- |
-| zsh           | XDG(+Legacy) | oh-my-zsh    | :x:                | Install oh-my-zsh to `~/git/oh-my-zsh`  |
-| nvim          | XDG          |              | :x:                | Run command `:PlugInstall`              |
-| newsboat      | XDG          |              | :heavy_check_mark: |                                         |
-| ~~sway~~      | XDG          |              | :heavy_check_mark: |                                         |
+| Application   | Dotfile type | Maintained         | Works out of box   | Dependencies       | Required extra steps                    |
+| ------------- | ------------ | ------------------ | :----------------: | ------------------ | --------------------------------------- |
+| zsh           | XDG(+Legacy) | :heavy_check_mark: | :x:                | oh-my-zsh          | Install oh-my-zsh to `~/git/oh-my-zsh`  |
+| nvim          | XDG          | :heavy_check_mark: | :x:                |                    | Run command `:PlugInstall`              |
+| newsboat      | XDG          | :heavy_check_mark: | :heavy_check_mark: |                    |                                         |
+| ~~sway~~      | XDG          | :x:                | :heavy_check_mark: |                    |                                         |
 
 ## XDG-Directories vs legacy dotfiles
 
