@@ -52,7 +52,8 @@ Note that this is **not recommended** for linux beginners, as it overrides a lot
 
 ```bash
 alias config="/usr/bin/git --git-dir=$HOME/git/dotfiles-linux/ --work-tree=$HOME"
-git clone --bare ~/git/dotfiles-linux
+config clone --bare git@github.com:DerDomee/dotfiles-linux.git ~/git/dotfiles-linux
+config reset --hard
 ```
 
 ### Cherry-Pick single dotfiles
