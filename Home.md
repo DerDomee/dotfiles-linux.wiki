@@ -19,7 +19,7 @@ All of my dotfiles are found in this repository. They are set up in a way that t
 
 | Application   | Dotfile type | Maintained         | Works out of box   | Dependencies       | Required extra steps                    |
 | ------------- | ------------ | ------------------ | :----------------: | ------------------ | --------------------------------------- |
-| zsh           | XDG(+Legacy) | :heavy_check_mark: | :x:                | oh-my-zsh          | Install oh-my-zsh to `~/git/oh-my-zsh`  |
+| zsh           | XDG + Legacy | :heavy_check_mark: | :x:                | oh-my-zsh          | Install oh-my-zsh to `~/git/oh-my-zsh`  |
 | nvim          | XDG          | :heavy_check_mark: | :x:                |                    | Run command `:PlugInstall`              |
 | newsboat      | XDG          | :heavy_check_mark: | :heavy_check_mark: |                    |                                         |
 | ~~sway~~      | XDG          | :x:                | :heavy_check_mark: |                    |                                         |
@@ -32,9 +32,8 @@ Some applications already use the official standard for XDG-Directories (e.g. `~
 
 1. **XDG**: Fully uses XDG Directories. The corresponding configuration file is typically placed in `~/.config/application/config`.
 2. **Legacy**: Does not use XDG as intended configuration customization. The file is typically placed in `~/.application`.
-3. **XDG(+Legacy)**: Partly uses XDG Directories for most configuration, but bootstraps the first loaded file as `~/.application`.
-4. **Custom**: Uses an arbitrary configuration path, that is somewhere inside the user's home directory.
-5. **Global**: Uses a global system directory (Mostly `/etc/application/...`). Inside this repository, these files are placed inside a special directory (`.config/dd-global/...`) and need to be copied over manually. (But there will be a script for that in the future!)
+3. **Custom**: Uses an arbitrary configuration path, that is somewhere inside the user's home directory.
+4. **Global**: Uses a global system directory (Mostly `/etc/application/...`). Inside this repository, these files are placed inside a special directory (`.config/dd-global/...`) and need to be copied over manually. (But there will be a script for that in the future!)
 
 
 ## Installation
