@@ -22,7 +22,7 @@ All of my dotfiles are found in this repository. They are set up in a way that t
 | zsh           | XDG(+Legacy) | oh-my-zsh    | :x:                | Install oh-my-zsh to `~/git/oh-my-zsh`  |
 | nvim          | XDG          |              | :x:                | Run command `:PlugInstall`              |
 | newsboat      | XDG          |              | :heavy_check_mark: |                                         |
-| sway          | XDG          |              | :heavy_check_mark: |                                         |
+| ~~sway~~      | XDG          |              | :heavy_check_mark: |                                         |
 
 ## XDG-Directories vs legacy dotfiles
 
