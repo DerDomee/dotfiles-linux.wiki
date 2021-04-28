@@ -58,15 +58,15 @@ When attempting to use my dotfiles, further configuration is needed with the dep
 
 ### Use whole repository
 When you want to copy over my entire repository, thus overriding _**ALL**_ your own dotfiles with mine, here are the steps you need to go through:
-1. Copy this repository as a bare repository in the following directory: `~/git/dotfiles-linux`
+1. Copy this repository as a bare repository in the following directory: `~/.local/share/dabs-repos/dotfiles-linux`
 2. Set up an alias `config` to interact with this bare repository in a git-like way from any directory
 3. Check out the repository to the current commit, together with setting up $HOME as the working directory for the repository
 
 Note that this is **not recommended** for linux beginners, as it overrides a lot of files from your own home directory. **Do not execute the following commands** if you don't understand what everyone of them does and what that means to your files. With my configuration, some applications may be not accessible for you and you might need to delete all overwritten files. Do **always have a backup** of your current dotfiles before installing mine!
 
 ```bash
-alias config="/usr/bin/git --git-dir=$HOME/git/dotfiles-linux/ --work-tree=$HOME"
-config clone --bare git@github.com:DerDomee/dotfiles-linux.git ~/git/dotfiles-linux
+alias config="/usr/bin/git --git-dir=$HOME/.local/share/dabs-repos/dotfiles-linux/ --work-tree=$HOME"
+config clone --bare git@github.com:DerDomee/dotfiles-linux.git ~/.local/share/dabs-repos/dotfiles-linux
 config reset --hard
 ```
 
@@ -76,7 +76,7 @@ When you only want to use my dotfiles for a single application, there are multip
 2. Download only one file from this repository and place it directly in your users home directory
 
 ### Customize repository location
-When using the whole repository to install my dotfiles, you may run into the issue that I personally story my repository in `~/git/dotfiles-linux`. If you do not want to store this repository in this specific location, you need to change the `config` alias both in the [installation script](#use-whole-repository) and in the config file for zsh to your desire.
+When using the whole repository to install my dotfiles, you may run into the issue that I personally story my repository in `~/.local/share/dabs-repos/dotfiles-linux`. If you do not want to store this repository in this specific location, you need to change the `config` alias both in the [installation script](#use-whole-repository) and in the config file for zsh to your desire.
 
 ## Updating and further usage after installation
 After a successfully installing the whole repository using the `config` alias, you can use `config` as a replacement for `git` in all regards of managing your dotfiles. For example, updating your dotfiles to the latest version from this repository, simply use
