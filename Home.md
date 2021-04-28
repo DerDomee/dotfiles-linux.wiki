@@ -6,7 +6,7 @@ This repo also contains very useful little scripts (bash, python, binaries), mos
 
 ## Table of contents
 1. [Supported applications](#supported-applications)
-2. [XDG-Directories vs legacy dotfiles](#xdg-directories-vs-legcy-dotfiles)
+2. [XDG-Directories vs legacy dotfiles](#xdg-directories-vs-legacy-dotfiles)
 3. [DABS support](#dabs-support)
 4. [Installation](#installation)
     1. [Dependencies](#dependencies)
