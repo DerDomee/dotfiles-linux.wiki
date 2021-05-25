@@ -24,4 +24,4 @@ When you only want to use my dotfiles for a single application, there are multip
 2. Download only one file from this repository and place it directly in your users home directory
 
 ### Customize repository location
-When using the whole repository to install my dotfiles, you may run into the issue that I personally story my repository in `~/.local/share/dabs-repos/dotfiles-linux`. If you do not want to store this repository in this specific location, you need to change the `config` alias both in the [installation script](#use-whole-repository) and in the config file for zsh to your desire.
+When using the whole repository to install my dotfiles, you may run into the issue that I personally store my repository in `~/.local/share/dabs-repos/dotfiles-linux`. If you do not want to store this repository in this specific location, you need to change the `config` alias both in the [installation script](#use-whole-repository) and in the config file for zsh to your desire.
