@@ -1,9 +1,10 @@
+# Installation
 There are two main ways to use my dotfiles: Either clone this entire repository and automatically sync your home directory with it, or manually copy over files you want to use. Both have pros and cons, but I recommend the latter for linux beginners.
 
-### Dependencies
+## Dependencies
 When attempting to use my dotfiles, further configuration is needed with the dependencies for some applications. For example: When using zsh, a working installation of oh-my-zsh is needed to use my configuration. Manual editing of the corresponding dotfile is needed then, as zsh's dotfile needs to point to the directory where oh-my-zsh is installed.
 
-### Use whole repository
+## Use whole repository
 When you want to copy over my entire repository, thus overriding _**ALL**_ your own dotfiles with mine, here are the steps you need to go through:
 1. Copy this repository as a bare repository in the following directory: `~/.local/share/dabs-repos/dotfiles-linux`
 2. Set up an alias `config` to interact with this bare repository in a git-like way from any directory
