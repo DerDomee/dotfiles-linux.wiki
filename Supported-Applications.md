@@ -8,6 +8,7 @@
 | ~~sway~~      | XDG          | :x:                | :heavy_check_mark: |                    |                                         |
 | i3            | XDG          | :heavy_check_mark: | :heavy_check_mark: |                    |                                         |
 | polybar       | XDG          | :heavy_check_mark: | :heavy_check_mark: |                    |                                         |
+| tmux          | XDG          | :heavy_check_mark: | :heavy_check_mark: |                    |                                         |
 
 "Maintained" means that I actively use this application with this configurations. If it is not maintained, I normally do not use this application anymore, but the (possibly outdated) dotfiles remain in this repository for everyone who uses the application anyway or for the case that I may return to the application.
 
