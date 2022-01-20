@@ -4,6 +4,8 @@ All of my dotfiles are found in this repository. They are set up in a way that t
 
 This repo also contains very useful little scripts (bash, python, binaries), mostly located in `~/.local/bin/` (that is added to PATH)
 
+Every script and configfile is designed to work with _**Arch Linux first**_. Using another distro might break some configs.
+
 ## Table of contents
 1. [Supported applications](#supported-applications)
 2. [XDG-Directories vs legacy dotfiles](#xdg-directories-vs-legacy-dotfiles)
