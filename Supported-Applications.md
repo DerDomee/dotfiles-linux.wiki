@@ -2,7 +2,7 @@
 
 | Application   | Dotfile type | Maintained         | Works out of box*  | Dependencies       | Required extra steps                    |
 | ------------- | ------------ | ------------------ | :----------------: | ------------------ | --------------------------------------- |
-| zsh           | XDG + Legacy | :heavy_check_mark: | :x:                | oh-my-zsh          | Install oh-my-zsh to `~/git/oh-my-zsh`  |
+| zsh           | XDG + Legacy | :heavy_check_mark: | :x:                | oh-my-zsh          | Install oh-my-zsh to `~/.local/share/dabs-repos/ohmyzsh`  |
 | nvim          | XDG          | :heavy_check_mark: | :x:                |                    | Run command `:PlugInstall`              |
 | newsboat      | XDG          | :heavy_check_mark: | :heavy_check_mark: |                    |                                         |
 | ~~sway~~      | XDG          | :x:                | :heavy_check_mark: |                    |                                         |
